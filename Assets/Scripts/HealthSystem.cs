@@ -10,7 +10,6 @@ public class HealthSystem : MonoBehaviour
 {
     public float playerHealth = 1f;
 
-    public float sliderUpwardMovementSpeed = .3f;
 
     public Slider healthSlider;
 
@@ -40,7 +39,7 @@ public class HealthSystem : MonoBehaviour
             {
 
 
-                //miniLevelManager.StopAllMiniLevelCoroutines();
+                miniLevelManager.StopAllMiniLevelCoroutines();
 
   
                 playerFallBehavior.StartPlayerFall(() =>
@@ -61,13 +60,14 @@ public class HealthSystem : MonoBehaviour
 
     public IEnumerator SlideHealthBarToMax()
     {
-        float time = Config.config.levels[Config.config.currentLevel].miniLevels[Config.config.currentMiniLevel].intervalAfter;
+        float duration = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel", 0)].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel", 0)].intervalAfter;
 
         float elapsedTime = 0f;
-        while (elapsedTime < time)
+        while (elapsedTime < duration)
         {
-            healthSlider.value += Mathf.Lerp(healthSlider.value, 1f, sliderUpwardMovementSpeed * Time.deltaTime);
             elapsedTime += Time.deltaTime;
+            healthSlider.value += Mathf.Lerp(healthSlider.value, 1f, Mathf.Clamp01(elapsedTime/ duration));
+            
             yield return null;
         }
         ResetHealth();

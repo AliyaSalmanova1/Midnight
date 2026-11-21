@@ -133,23 +133,23 @@ public class ConfigSingleton : MonoBehaviour
     {
         new LevelConfig("Level 1: Sadness", new List<MiniLevelConfig>()
         {
-            new MiniLevelConfig(20f, 4f, 2f, 4f, 10f, 4f, 1f),
-            new MiniLevelConfig(20f, 4f, 1f, 3f, 10f, 4f, 1f),
-            new MiniLevelConfig(35f, 4f, 2f, 4f, 10f, 4f, 1f)
+            new MiniLevelConfig(20f, 4f, 2f, 4f, 10f, 4f, 1f, 0.2f),
+            new MiniLevelConfig(20f, 4f, 1f, 3f, 10f, 4f, 1f, 0.2f),
+            new MiniLevelConfig(35f, 4f, 2f, 4f, 10f, 4f, 1f, 0.2f)
         }),
 
         new LevelConfig("Level 2: Anxiety", new List<MiniLevelConfig>()
         {
-            new MiniLevelConfig(5f, 4f, 1f, 3f, 5f, 1f, 1f),
-            new MiniLevelConfig(10f, 4f, 1f, 3f, -5f, -1f, 1f),
-            new MiniLevelConfig(15f, 4f, 1f, 3f, -5f, -1f, 1f)
+            new MiniLevelConfig(5f, 4f, 1f, 3f, 1f, 1f, 1f, 0.2f),
+            new MiniLevelConfig(10f, 4f, 1f, 3f, -5f, -1f, 1f, 0.2f),
+            new MiniLevelConfig(15f, 4f, 1f, 3f, -5f, -1f, 1f, 0.2f)
         }),
 
         new LevelConfig("Level 3: Anger", new List<MiniLevelConfig>()
         {
-            new MiniLevelConfig(5f, 4f, 1f, 3f, 1f, 1f, 1f),
-            new MiniLevelConfig(10f, 4f, 1f, 3f, 1f, 1f, 1f),
-            new MiniLevelConfig(15f, 4f, 1f, 3f, 1f, 1f, 1f)
+            new MiniLevelConfig(5f, 4f, 1f, 3f, 1f, 1f, 1f, 0.2f),
+            new MiniLevelConfig(10f, 4f, 1f, 3f, 1f, 1f, 1f, 0.2f),
+            new MiniLevelConfig(15f, 4f, 1f, 3f, 1f, 1f, 1f, 0.2f)
         })
     };
     #endregion
@@ -185,9 +185,12 @@ public class MiniLevelConfig
 
     public float weatherSpawnerActivationInterval;
 
+    public float weatherSpawnerDeactivationInterval;
+
     
 
-    public MiniLevelConfig(float duration, float intervalAfter, float weatherActionIntervalMin, float weatherActionIntervalMax, float weatherActionLeftSpeed, float weatherActionFallSpeed, float weatherSpawnerActivationInterval)
+    public MiniLevelConfig(float duration, float intervalAfter, float weatherActionIntervalMin, float weatherActionIntervalMax, float weatherActionLeftSpeed, float weatherActionFallSpeed, float weatherSpawnerActivationInterval,
+    float weatherSpawnerDeactivationInterval)
     {
         this.duration = duration;
         this.intervalAfter = intervalAfter;
@@ -196,6 +199,7 @@ public class MiniLevelConfig
         this.weatherActionLeftSpeed = weatherActionLeftSpeed;
         this.weatherActionFallSpeed = weatherActionFallSpeed;
         this.weatherSpawnerActivationInterval = weatherSpawnerActivationInterval;
+        this.weatherSpawnerDeactivationInterval = weatherSpawnerDeactivationInterval;
     }
 }
 

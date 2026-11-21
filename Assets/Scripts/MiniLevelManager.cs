@@ -72,9 +72,9 @@ public class MiniLevelManager : MonoBehaviour
     public IEnumerator StartMiniLevelBreakTimeCount()
     {
         
-        yield return StartCoroutine(weatherSystemConfig.weatherSystemManagers[PlayerPrefs.GetInt("CurrentLevel", 0)].DeactivateWeatherSpawners(Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherSpawnerActivationInterval));
         levelUI.ClearMiniLevelUI();
-        healthSystem.StartCoroutine(healthSystem.SlideHealthBarToMax());
+        yield return StartCoroutine(weatherSystemConfig.weatherSystemManagers[PlayerPrefs.GetInt("CurrentLevel", 0)].DeactivateWeatherSpawners(Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherSpawnerDeactivationInterval));
+   
         yield return new WaitForSeconds(Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].intervalAfter);
         
         
@@ -89,20 +89,23 @@ public class MiniLevelManager : MonoBehaviour
     {
         levelUI.UpdateMiniLevelUI();
 
-        float weatherActionIntervalMin = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherActionIntervalMin;
-        float weatherActionIntervalMax = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherActionIntervalMax;
-        float weatherActionLeftSpeed = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherActionLeftSpeed;
-        float weatherActionFallSpeed = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherActionFallSpeed;
-        float weatherSpawnerActivationInterval = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].weatherSpawnerActivationInterval;   
+        MiniLevelConfig currentMiniLevel = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")];
+
+        float weatherActionIntervalMin = currentMiniLevel.weatherActionIntervalMin;
+        float weatherActionIntervalMax = currentMiniLevel.weatherActionIntervalMax;
+        float weatherActionLeftSpeed = currentMiniLevel.weatherActionLeftSpeed;
+        float weatherActionFallSpeed = currentMiniLevel.weatherActionFallSpeed;
+        float weatherSpawnerActivationInterval = currentMiniLevel.weatherSpawnerActivationInterval;   
         StartCoroutine(weatherSystemConfig.weatherSystemManagers[PlayerPrefs.GetInt("CurrentLevel", 0)].GetComponent<WeatherSystemManager>().ActivateWeatherSpawners(
             weatherSpawnerActivationInterval,
             weatherActionIntervalMin,
             weatherActionIntervalMax,
             weatherActionLeftSpeed,
             weatherActionFallSpeed));
-        yield return new WaitForSeconds(Config.config.levels[PlayerPrefs.GetInt("CurrentLevel")].miniLevels[PlayerPrefs.GetInt("CurrentMiniLevel")].duration);
+        yield return new WaitForSeconds(currentMiniLevel.duration);
         
         StartCoroutine(StartMiniLevelBreakTimeCount());
+        healthSystem.StartCoroutine(healthSystem.SlideHealthBarToMax());
         
         
     }

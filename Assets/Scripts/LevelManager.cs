@@ -47,7 +47,7 @@ public class LevelManager : MonoBehaviour
         if (SceneManager.GetActiveScene().name == Config.config.flyingGameplayScene)
         {
 
-            StopCoroutine(miniLevelManager.StartMiniLevelTimeCount());
+            miniLevelManager.StopAllMiniLevelCoroutines();
             levelUI.UpdateLevelUI();
 
             WeatherSystemConfig weatherSystemConfig = FindAnyObjectByType<WeatherSystemConfig>();

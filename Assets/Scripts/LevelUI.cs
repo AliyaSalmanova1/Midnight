@@ -16,7 +16,12 @@ public class LevelUI : MonoBehaviour
     public void UpdateLevelUI()
     {
         Debug.Log("Updating level UI");
-        levelText.text = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel", 0)].name;
+
+        if (PlayerPrefs.GetInt("CurrentLevel", 0) < Config.config.levels.Count)
+        {
+            levelText.text = Config.config.levels[PlayerPrefs.GetInt("CurrentLevel", 0)].name;
+        }
+   
     }
     public void UpdateMiniLevelUI()
     {

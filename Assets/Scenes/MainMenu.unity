@@ -2577,21 +2577,21 @@ MonoBehaviour:
   - name: 'Level 1: Sadness'
     miniLevels:
     - duration: 20
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 2
       weatherActionIntervalMax: 4
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: -5
       weatherSpawnerActivationInterval: 1
     - duration: 20
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: -5
       weatherSpawnerActivationInterval: 1
     - duration: 35
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 2
       weatherActionIntervalMax: 4
       weatherActionLeftSpeed: 0
@@ -2600,21 +2600,21 @@ MonoBehaviour:
   - name: 'Level 2: Anxiety'
     miniLevels:
     - duration: 5
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: -5
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
     - duration: 10
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: -5
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
     - duration: 15
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: -5
@@ -2623,21 +2623,21 @@ MonoBehaviour:
   - name: 'Level 3: Anger'
     miniLevels:
     - duration: 5
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
     - duration: 10
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
     - duration: 15
-      intervalAfter: 4
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: 0
