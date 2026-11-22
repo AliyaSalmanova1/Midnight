@@ -67,16 +67,7 @@ public class MainMenuButtonManager : MenuButtonAbstractManager
         creditsCanvas.SetActive(false);
     }
 
-    public void ExitGame()
-    {
-        PlayOnClickSound();
-        sceneSwitchManager.ExitGame();
-    }
 
-    protected void PlayOnClickSound()
-    {
-        RuntimeManager.PlayOneShot(uiClickSound);
-    }
 
 
 }
