@@ -33,6 +33,14 @@ public class PauseMenuButtonManager : MenuButtonAbstractManager
     }
     
 
+    public void GoToPauseMenu()
+    {
+        PlayOnClickSound();
+        base.DisableAllCanvases();
+        base.ClickNewCanvasButton(pauseMenuCanvas);
+        Time.timeScale = 0f;
+    }
+
     public override void DisableAllCanvases()
     {
         base.DisableAllCanvases();
@@ -41,9 +49,6 @@ public class PauseMenuButtonManager : MenuButtonAbstractManager
     }
 
 
-    void PlayOnClickSound()
-    {
-        RuntimeManager.PlayOneShot(uiClickSound);
-    }
+
 
 }

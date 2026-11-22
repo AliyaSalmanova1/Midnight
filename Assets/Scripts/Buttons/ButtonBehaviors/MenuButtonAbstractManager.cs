@@ -37,6 +37,7 @@ public class MenuButtonAbstractManager : MonoBehaviour
     public virtual void ClickNewCanvasButton(GameObject canvasToOpen)
     {
         PlayOnClickSound();
+        
   
         canvasToOpen.SetActive(true);
         

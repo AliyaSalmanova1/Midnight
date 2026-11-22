@@ -52,7 +52,7 @@ public class FadeInFadeOut : MonoBehaviour
         while (elapsedTime < duration)
         {
             Debug.Log("Vignette closing: " + vignette.intensity.value);
-            elapsedTime += Time.deltaTime;
+            elapsedTime += Time.unscaledDeltaTime;
             vignette.intensity.value = Mathf.Lerp(0f, 1f, Mathf.Clamp01(elapsedTime / duration));
 
             yield return null;
@@ -72,7 +72,7 @@ public class FadeInFadeOut : MonoBehaviour
         while (elapsedTime < duration)
         {
             Debug.Log("Vignette closing: " + vignette.intensity.value);
-            elapsedTime += Time.deltaTime;
+            elapsedTime += Time.unscaledDeltaTime;
             vignette.intensity.value = Mathf.Lerp(0f, 1f, Mathf.Clamp01(elapsedTime / duration));
 
             yield return null;
@@ -98,7 +98,7 @@ public class FadeInFadeOut : MonoBehaviour
 
         while (elapsedTime < duration)
         {
-            elapsedTime += Time.deltaTime;
+            elapsedTime += Time.unscaledDeltaTime;
 
             Debug.Log("Vignette opening: " + vignette.intensity.value);
             vignette.intensity.value = Mathf.Lerp(1f, 0f, Mathf.Clamp01(elapsedTime / duration));
