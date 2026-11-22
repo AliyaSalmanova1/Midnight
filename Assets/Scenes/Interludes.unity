@@ -7113,7 +7113,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 4fd201238518d42008cdc9686cbc09e2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ab37a831ba2b94ba298a378cfce90a23, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9414,34 +9414,119 @@ MonoBehaviour:
       seconds: 1
   - dialogues:
     - character: 0
-      text: Interlude 2
-      imageWidth: 0
-      imageHeight: 0
+      text: 'You made it. '
+      imageWidth: 30
+      imageHeight: 10
+      seconds: 40
+    - character: 1
+      text: What was even the point of that?
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 0
+      text: 'Well, you always told me that rain makes you feel sad. '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 0
+      text: 'So maybe if you could deal with that, you could deal with difficulties
+        in real life.  '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 0
+      text: 'Tell me more about your life. Say anything. You know you used to be
+        able to me anything. '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 1
+      text: Well, my love life sucks. I keep feeling like people don't like me enough.
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 1
+      text: 'And in terms of my craft, I feel like I always have to prove I''m as
+        good as the men, so that they wouldn''t act like I''m less than. '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 0
+      text: 'You don''t have to want to prove that you''re strong like a man. A girl
+        can be strong in her own way. The strength comes from your femininity too.  '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 0
+      text: 'Listen, in dreams, you can''t think clearly. You won''t be able to talk
+        to me for long. I disappear soon every time, and you go on to the next part.  '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+    - character: 1
+      text: 'That''s the worst part of this dream... '
+      imageWidth: 40
+      imageHeight: 40
+      seconds: 40
+  - dialogues:
+    - character: 0
+      text: 'Hey, kid. '
+      imageWidth: 30
+      imageHeight: 10
+      seconds: 0
+    - character: 0
+      text: You made it again of course.
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 0
+      text: Next will be your last challenge.
+      imageWidth: 40
+      imageHeight: 20
       seconds: 0
     - character: 1
-      text: Interlude 2
-      imageWidth: 0
-      imageHeight: 0
+      text: And then what?
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 0
+      text: And then you'll wake up.
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 1
+      text: 'If I wake up, I''ll never see you again... '
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 0
+      text: Dreams don't last forever, kid...
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 0
+      text: But if you can get through all this, you know you can handle real life.
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 0
+      text: Have hope and faith, as without them a person breaks.
+      imageWidth: 40
+      imageHeight: 20
+      seconds: 0
+    - character: 1
+      text: I still remember you saying that when you were alive...
+      imageWidth: 40
+      imageHeight: 20
       seconds: 0
   - dialogues:
     - character: 0
-      text: Interlude 3
+      text: And now we part...
       imageWidth: 0
       imageHeight: 0
       seconds: 0
     - character: 1
-      text: Interlude 3
-      imageWidth: 0
-      imageHeight: 0
-      seconds: 0
-  - dialogues:
-    - character: 0
-      text: Interlude 4
-      imageWidth: 0
-      imageHeight: 0
-      seconds: 0
-    - character: 1
-      text: Interlude 4
+      text: And now we part...
       imageWidth: 0
       imageHeight: 0
       seconds: 0

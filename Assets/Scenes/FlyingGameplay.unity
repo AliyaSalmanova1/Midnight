@@ -2494,9 +2494,9 @@ MonoBehaviour:
   mainmenuScene: MainMenu
   flyingGameplayScene: FlyingGameplay
   interludeScene: Interludes
-  flySpeed: 5
+  flySpeed: 6
   walkSpeed: 10
-  scrollSpeed: 1
+  scrollSpeed: 0.7
   secondsBetweenWindMin: 1
   secondsBetweenWindMax: 3
   windMoveLeftSpeed: 1
