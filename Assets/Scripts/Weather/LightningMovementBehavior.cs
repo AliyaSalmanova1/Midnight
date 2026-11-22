@@ -11,24 +11,28 @@ using Assets.Scripts;
 public class LightningMovementBehavior : WeatherMovementBehavior
 {
 
+    public Collider2D collider_2D;
 
     public SpriteRenderer spriteRenderer;
 
     public override void Start()
     {
-        base.Start(); 
-
+        collider_2D = GetComponent<Collider2D>();
+        collider_2D.enabled = false;
         spriteRenderer = GetComponent<SpriteRenderer>();
-
         Color tempColor = spriteRenderer.color;
         tempColor.a = .2f;
         spriteRenderer.color = tempColor;
 
-        StartCoroutine(MakeLightningStrike());
 
     }
 
-    IEnumerator MakeLightningStrike()
+    public override void MakeWeatherMove(float weatherActionLeftSpeed, float weatherActionFallSpeed)
+    {
+        StartCoroutine(MakeLightningStrike());
+    }
+
+    public IEnumerator MakeLightningStrike()
     {
 
         yield return new WaitForSeconds(Config.config.timeBetweenLightningStrikes);
@@ -38,7 +42,9 @@ public class LightningMovementBehavior : WeatherMovementBehavior
         spriteRenderer.color = tempColor;
 
 
-        Destroy(gameObject, Config.config.timeToDestroyLightningStrike);
+        collider_2D.enabled = true;
+        yield return new WaitForSeconds(Config.config.timeToDestroyLightningStrike);
+        Destroy(gameObject);
 
     }
 

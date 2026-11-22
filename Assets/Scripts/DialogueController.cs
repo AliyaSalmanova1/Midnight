@@ -77,8 +77,6 @@ public class DialogueController : MonoBehaviour
 
             }
             dialogueModel.dialogueIndex++;
-    
-            yield return new WaitForSeconds(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].seconds);
 
             if (dialogueModel.dialogueIndex == dialogueModel.dialogueGroups[interludeIndex].dialogues.Count)
             {
@@ -86,8 +84,17 @@ public class DialogueController : MonoBehaviour
                 dialogueUI.ClearDialogue();
                 inputActionsController.EnableGirlInterludeMovements();
                 StopCoroutine(SwitchDialogueAutomatically());
+                yield break;
                 
             }
+            else
+            {
+                yield return new WaitForSeconds(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].seconds);
+
+            }
+    
+            
+            
         }
         
     }

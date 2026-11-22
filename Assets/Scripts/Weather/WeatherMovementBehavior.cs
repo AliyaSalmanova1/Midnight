@@ -21,6 +21,11 @@ public class WeatherMovementBehavior : MonoBehaviour
     {
         
     }
+
+    public virtual void MakeWeatherMove(float weatherActionLeftSpeed, float weatherActionFallSpeed)
+    {
+        StartCoroutine(MoveWeatherAction(weatherActionLeftSpeed, weatherActionFallSpeed));
+    }
     
 
     

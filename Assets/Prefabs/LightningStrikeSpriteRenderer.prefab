@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3790061500941909567}
   - component: {fileID: 8870080439916280377}
   - component: {fileID: 6961947110679197589}
+  - component: {fileID: 7246148331330436801}
   m_Layer: 0
   m_Name: LightningStrikeSpriteRenderer
   m_TagString: WeatherObstacle
@@ -133,6 +134,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1bfcac7e9d9594d12b666e7a91a618e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  rigidbody2D: {fileID: 0}
+  collider_2D: {fileID: 0}
   spriteRenderer: {fileID: 35033284866521093}
 --- !u!61 &6961947110679197589
 BoxCollider2D:
@@ -180,3 +183,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 5.4, y: 14.08}
   m_EdgeRadius: 0
+--- !u!114 &7246148331330436801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2020815292254257461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bfcac7e9d9594d12b666e7a91a618e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightningMovementBehavior
+  rigidbody2D: {fileID: 0}
+  collider_2D: {fileID: 0}
+  spriteRenderer: {fileID: 0}

@@ -26,7 +26,7 @@ public class WeatherSpawnerBehavior : MonoBehaviour
 
             WeatherMovementBehavior moveWeatherAction = rainDrop.GetComponent<WeatherMovementBehavior>();
 
-            StartCoroutine(moveWeatherAction.MoveWeatherAction(weatherActionLeftSpeed, weatherActionFallSpeed));
+            moveWeatherAction.MakeWeatherMove(weatherActionLeftSpeed, weatherActionFallSpeed);
      
             yield return new WaitForSeconds(randomAmountOfSecs);
         }
