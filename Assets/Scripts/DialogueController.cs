@@ -65,16 +65,20 @@ public class DialogueController : MonoBehaviour
             switch (dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].character)
             {
                 case Character.DAUGHTER: 
-                    dialogueUI.ChangeDaughterDialogue(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].text);
+                    dialogueUI.ChangeDaughterDialogue(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].text,
+                    dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].imageWidth,
+                    dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].imageHeight);
                     break;
                 case Character.FATHER: 
-                    dialogueUI.ChangeFatherDialogue(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].text);
+                    dialogueUI.ChangeFatherDialogue(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].text,
+                    dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].imageWidth,
+                    dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].imageHeight);
                     break;
 
             }
             dialogueModel.dialogueIndex++;
     
-            yield return new WaitForSeconds(Config.config.dialogueSwitcherSpeed);
+            yield return new WaitForSeconds(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].seconds);
 
             if (dialogueModel.dialogueIndex == dialogueModel.dialogueGroups[interludeIndex].dialogues.Count)
             {

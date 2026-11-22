@@ -2583,6 +2583,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: -5
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
     - duration: 20
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
@@ -2590,6 +2591,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: -5
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
     - duration: 35
       intervalAfter: 0.5
       weatherActionIntervalMin: 2
@@ -2597,6 +2599,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: -5
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
   - name: 'Level 2: Anxiety'
     miniLevels:
     - duration: 5
@@ -2606,6 +2609,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: -5
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
     - duration: 10
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
@@ -2613,6 +2617,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: -5
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
     - duration: 15
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
@@ -2620,6 +2625,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: -5
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
   - name: 'Level 3: Anger'
     miniLevels:
     - duration: 5
@@ -2629,6 +2635,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
     - duration: 10
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
@@ -2636,6 +2643,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
     - duration: 15
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
@@ -2643,6 +2651,7 @@ MonoBehaviour:
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 0.2
 --- !u!4 &665421894
 Transform:
   m_ObjectHideFlags: 0

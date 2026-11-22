@@ -1,0 +1,2496 @@
+fileFormatVersion: 2
+guid: 2ed35a1b02dd74ad3992e8495b749a33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8681856377768528257
+    second: rightDialogue_0
+  - first:
+      213: -2163770282512274988
+    second: rightDialogue_1
+  - first:
+      213: -950155860684551246
+    second: rightDialogue_2
+  - first:
+      213: -6528934803933408634
+    second: rightDialogue_3
+  - first:
+      213: 6078543743578495214
+    second: rightDialogue_4
+  - first:
+      213: -7266180501500312304
+    second: rightDialogue_5
+  - first:
+      213: -8913734934247241081
+    second: rightDialogue_6
+  - first:
+      213: -1499589209116761745
+    second: rightDialogue_7
+  - first:
+      213: 8194529131825954480
+    second: rightDialogue_8
+  - first:
+      213: 442669832587130171
+    second: rightDialogue_9
+  - first:
+      213: -4042506506973806078
+    second: rightDialogue_10
+  - first:
+      213: 6968849235417156595
+    second: rightDialogue_11
+  - first:
+      213: 4084925641444157571
+    second: rightDialogue_12
+  - first:
+      213: -1752056139004459539
+    second: rightDialogue_13
+  - first:
+      213: -6852241283823470699
+    second: rightDialogue_14
+  - first:
+      213: -865334718485043520
+    second: rightDialogue_15
+  - first:
+      213: 2481330368975876849
+    second: rightDialogue_16
+  - first:
+      213: -4594555921956545477
+    second: rightDialogue_17
+  - first:
+      213: -8379362795833903682
+    second: rightDialogue_18
+  - first:
+      213: 3288823973372159186
+    second: rightDialogue_19
+  - first:
+      213: -6443893809609037856
+    second: rightDialogue_20
+  - first:
+      213: -2423141645380868028
+    second: rightDialogue_21
+  - first:
+      213: 5563229990677280511
+    second: rightDialogue_22
+  - first:
+      213: 6441067698749447539
+    second: rightDialogue_23
+  - first:
+      213: 1954226320841121505
+    second: rightDialogue_24
+  - first:
+      213: -4365098591652836649
+    second: rightDialogue_25
+  - first:
+      213: -3798154439562289105
+    second: rightDialogue_26
+  - first:
+      213: -7250152258681783855
+    second: rightDialogue_27
+  - first:
+      213: 5306110164240185079
+    second: rightDialogue_28
+  - first:
+      213: 7866991004037517392
+    second: rightDialogue_29
+  - first:
+      213: 8617044078325208305
+    second: rightDialogue_30
+  - first:
+      213: -4853407044674046861
+    second: rightDialogue_31
+  - first:
+      213: 3110707252280753340
+    second: rightDialogue_32
+  - first:
+      213: 3372799649895085951
+    second: rightDialogue_33
+  - first:
+      213: -8090969391276873337
+    second: rightDialogue_34
+  - first:
+      213: -7184190078263577204
+    second: rightDialogue_35
+  - first:
+      213: -7116996816601032698
+    second: rightDialogue_36
+  - first:
+      213: 8236055868990747661
+    second: rightDialogue_37
+  - first:
+      213: -2222973783046286717
+    second: rightDialogue_38
+  - first:
+      213: 3256944575877600790
+    second: rightDialogue_39
+  - first:
+      213: 8258409921917518049
+    second: rightDialogue_40
+  - first:
+      213: -3781747848978530551
+    second: rightDialogue_41
+  - first:
+      213: 9219602455500315339
+    second: rightDialogue_42
+  - first:
+      213: -1177913296888648210
+    second: rightDialogue_43
+  - first:
+      213: 6456453339216875047
+    second: rightDialogue_44
+  - first:
+      213: 3198616961790820452
+    second: rightDialogue_45
+  - first:
+      213: 179564789157140533
+    second: rightDialogue_46
+  - first:
+      213: -2175195595813735984
+    second: rightDialogue_47
+  - first:
+      213: 6710647163392788932
+    second: rightDialogue_48
+  - first:
+      213: 4779384822935654766
+    second: rightDialogue_49
+  - first:
+      213: 3619397115970661995
+    second: rightDialogue_50
+  - first:
+      213: -4463247847299958296
+    second: rightDialogue_51
+  - first:
+      213: -1898827374048856078
+    second: rightDialogue_52
+  - first:
+      213: 1054415955693178282
+    second: rightDialogue_53
+  - first:
+      213: -8520819439502072672
+    second: rightDialogue_54
+  - first:
+      213: 4411924489252192044
+    second: rightDialogue_55
+  - first:
+      213: 7577632967878677775
+    second: rightDialogue_56
+  - first:
+      213: -4044647001925757219
+    second: rightDialogue_57
+  - first:
+      213: 685679424177550087
+    second: rightDialogue_58
+  - first:
+      213: 6483985361699875730
+    second: rightDialogue_59
+  - first:
+      213: -4851967460116795002
+    second: rightDialogue_60
+  - first:
+      213: -5884138999238008433
+    second: rightDialogue_61
+  - first:
+      213: -8959078339806732679
+    second: rightDialogue_62
+  - first:
+      213: -2054217635753122150
+    second: rightDialogue_63
+  - first:
+      213: 4630129555923873818
+    second: rightDialogue_64
+  - first:
+      213: -3696839641804898884
+    second: rightDialogue_65
+  - first:
+      213: -783489734999985981
+    second: rightDialogue_66
+  - first:
+      213: 4373130825814270307
+    second: rightDialogue_67
+  - first:
+      213: 4864808226543105098
+    second: rightDialogue_68
+  - first:
+      213: -2843850936291273752
+    second: rightDialogue_69
+  - first:
+      213: -3748412697404966274
+    second: rightDialogue_70
+  - first:
+      213: 7356536734151330876
+    second: rightDialogue_71
+  - first:
+      213: 6401664301884517634
+    second: rightDialogue_72
+  - first:
+      213: 6796102778527653463
+    second: rightDialogue_73
+  - first:
+      213: 717291138006712338
+    second: rightDialogue_74
+  - first:
+      213: 8489831955360354434
+    second: rightDialogue_75
+  - first:
+      213: 5124531213011592437
+    second: rightDialogue_76
+  - first:
+      213: 5479243841086968637
+    second: rightDialogue_77
+  - first:
+      213: 4198745467058922219
+    second: rightDialogue_78
+  - first:
+      213: -198886391906992576
+    second: rightDialogue_79
+  - first:
+      213: -2624004149519683337
+    second: rightDialogue_80
+  - first:
+      213: 4558227192192523717
+    second: rightDialogue_81
+  - first:
+      213: -4939584210273037970
+    second: rightDialogue_82
+  - first:
+      213: 4987035301896536312
+    second: rightDialogue_83
+  - first:
+      213: -1268344741342226700
+    second: rightDialogue_84
+  - first:
+      213: -4444385994993012376
+    second: rightDialogue_85
+  - first:
+      213: 2221080379808458726
+    second: rightDialogue_86
+  - first:
+      213: -233226410322869448
+    second: rightDialogue_87
+  - first:
+      213: -6355481271839145312
+    second: rightDialogue_88
+  - first:
+      213: -8795060658663129895
+    second: rightDialogue_89
+  - first:
+      213: 5968099574003625686
+    second: rightDialogue_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rightDialogue_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2170
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1894adb80662c7870800000000000000
+      internalID: 8681856377768528257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_1
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 683
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d92f47646eb8f1e0800000000000000
+      internalID: -2163770282512274988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_2
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 699
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb44a2674e50d2f0800000000000000
+      internalID: -950155860684551246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_3
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 697
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6825dd933609465a0800000000000000
+      internalID: -6528934803933408634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_4
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 683
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee85bab44535b5450800000000000000
+      internalID: 6078543743578495214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_5
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 685
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015443ee457592b90800000000000000
+      internalID: -7266180501500312304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_6
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 675
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a0436ed4d0c4480800000000000000
+      internalID: -8913734934247241081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_7
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 682
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6126993f83603be0800000000000000
+      internalID: -1499589209116761745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_8
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 691
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be731434d0d8b170800000000000000
+      internalID: 8194529131825954480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_9
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 665
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35332c0edda42600800000000000000
+      internalID: 442669832587130171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_10
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 663
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2020f9100c126e7c0800000000000000
+      internalID: -4042506506973806078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_11
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 697
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbca42057356b060800000000000000
+      internalID: 6968849235417156595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_12
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 681
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388e9206a3290b830800000000000000
+      internalID: 4084925641444157571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_13
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 681
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5c81079327fa7e0800000000000000
+      internalID: -1752056139004459539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_14
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 685
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5977f6a6bd2f7e0a0800000000000000
+      internalID: -6852241283823470699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_15
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 667
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6e2e488a6bdf3f0800000000000000
+      internalID: -865334718485043520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_16
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 667
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2323de2d47f6220800000000000000
+      internalID: 2481330368975876849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_17
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 686
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cdc136bbbdc30c0800000000000000
+      internalID: -4594555921956545477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_18
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 665
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb53236dee586bb80800000000000000
+      internalID: -8379362795833903682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_19
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 673
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4e2a59aff34ad20800000000000000
+      internalID: 3288823973372159186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_20
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 687
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e72aeba8b0b296a0800000000000000
+      internalID: -6443893809609037856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_21
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 680
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4482e9a03854f5ed0800000000000000
+      internalID: -2423141645380868028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_22
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 675
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff67e168330943d40800000000000000
+      internalID: 5563229990677280511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_23
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 677
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d143e12f4436950800000000000000
+      internalID: 6441067698749447539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_24
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 684
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee14702c7ece1b10800000000000000
+      internalID: 1954226320841121505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_25
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 670
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da89fa45fd0c63c0800000000000000
+      internalID: -4365098591652836649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_26
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 675
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2021d329ae3a4bc0800000000000000
+      internalID: -3798154439562289105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_27
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 683
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9b6c50fe8426b90800000000000000
+      internalID: -7250152258681783855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_28
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 685
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f630a6d41713a940800000000000000
+      internalID: 5306110164240185079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_29
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 673
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05099d613aa2d2d60800000000000000
+      internalID: 7866991004037517392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_30
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 668
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f415762fe3e59770800000000000000
+      internalID: 8617044078325208305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_31
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 674
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37433dfd10c35acb0800000000000000
+      internalID: -4853407044674046861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_32
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 683
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcfc64c3c37b2b20800000000000000
+      internalID: 3110707252280753340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_33
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 677
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77fe8669679ece20800000000000000
+      internalID: 3372799649895085951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_34
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 677
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7892268d43a17bf80800000000000000
+      internalID: -8090969391276873337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_35
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 665
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85b632ff21ac4c90800000000000000
+      internalID: -7184190078263577204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_36
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 677
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608d8ee4a195b3d90800000000000000
+      internalID: -7116996816601032698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_37
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 667
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04f6752d295c4270800000000000000
+      internalID: 8236055868990747661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_38
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 677
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38215844f196621e0800000000000000
+      internalID: -2222973783046286717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_39
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 661
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616d152f5ddf23d20800000000000000
+      internalID: 3256944575877600790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_40
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 667
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0847da114cb9270800000000000000
+      internalID: 8258409921917518049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_41
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 661
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f798f2e58848bc0800000000000000
+      internalID: -3781747848978530551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_42
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 661
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca5a62f59b92ff70800000000000000
+      internalID: 9219602455500315339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_43
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 667
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed2ebae81637afe0800000000000000
+      internalID: -1177913296888648210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_44
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 659
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e08e0ba1ee99950800000000000000
+      internalID: 6456453339216875047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_45
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 661
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460c4140e25c36c20800000000000000
+      internalID: 3198616961790820452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_46
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 651
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53811ef6931fd7200800000000000000
+      internalID: 179564789157140533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_47
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 192
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1378a512720d1e0800000000000000
+      internalID: -2175195595813735984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_48
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 134
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c982036a02012d50800000000000000
+      internalID: 6710647163392788932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_49
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 97
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6119f79c29c35240800000000000000
+      internalID: 4779384822935654766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_50
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 77
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e2186208eaa3230800000000000000
+      internalID: 3619397115970661995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_51
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9b82deabb5f02c0800000000000000
+      internalID: -4463247847299958296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_52
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7b700509206a5e0800000000000000
+      internalID: -1898827374048856078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_53
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 45
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad8894a9b902ae00800000000000000
+      internalID: 1054415955693178282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_54
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 55
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a46c317dd7ffb980800000000000000
+      internalID: -8520819439502072672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_55
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f39b592fd4a3d30800000000000000
+      internalID: 4411924489252192044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_56
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 47
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0592b84909292960800000000000000
+      internalID: 7577632967878677775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_57
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6dd503bf68ed7c0800000000000000
+      internalID: -4044647001925757219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_58
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 57
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703b5ebadc5048900800000000000000
+      internalID: 685679424177550087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_59
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 55
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b24f4355ebbf950800000000000000
+      internalID: 6483985361699875730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_60
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 47
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681fbf54d495aacb0800000000000000
+      internalID: -4851967460116795002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_61
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 55
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81656571c6575ea0800000000000000
+      internalID: -5884138999238008433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_62
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 47
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e5ce897b5faa380800000000000000
+      internalID: -8959078339806732679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_63
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 43
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96a799a1f3fd73e0800000000000000
+      internalID: -2054217635753122150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_64
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 15
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1031e4bc46814040800000000000000
+      internalID: 4630129555923873818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_65
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 18
+        width: 55
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdf2a6beef22bcc0800000000000000
+      internalID: -3696839641804898884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_66
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 13
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c03924bc3c7025f0800000000000000
+      internalID: -783489734999985981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_67
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 17
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36168f4f05b70bc30800000000000000
+      internalID: 4373130825814270307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_68
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 49
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44ff73ae45438340800000000000000
+      internalID: 4864808226543105098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_69
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 34
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3523c04ac9888d0800000000000000
+      internalID: -2843850936291273752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_70
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 17
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7afc9bf286fafbc0800000000000000
+      internalID: -3748412697404966274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_71
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 17
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cc330ee2ba71660800000000000000
+      internalID: 7356536734151330876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_72
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d202dd3c747d850800000000000000
+      internalID: 6401664301884517634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_73
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 17
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e9f23487b905e50800000000000000
+      internalID: 6796102778527653463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_74
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2100d695d7454f900800000000000000
+      internalID: 717291138006712338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_75
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 25
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280930eae21f1d570800000000000000
+      internalID: 8489831955360354434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_76
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f425ffbcfdfd1740800000000000000
+      internalID: 5124531213011592437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_77
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 23
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d335cb14e3f2a0c40800000000000000
+      internalID: 5479243841086968637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_78
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 14
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be22452a1c0f44a30800000000000000
+      internalID: 4198745467058922219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_79
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 17
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e79bb51e96d3df0800000000000000
+      internalID: -198886391906992576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_80
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 15
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f07abae02aa59bd0800000000000000
+      internalID: -2624004149519683337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_81
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd59241b73124f30800000000000000
+      internalID: 4558227192192523717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_82
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 14
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e611c80f452137bb0800000000000000
+      internalID: -4939584210273037970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_83
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 15
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f040e34f22853540800000000000000
+      internalID: 4987035301896536312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_84
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 17
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6df8f7d2fe56ee0800000000000000
+      internalID: -1268344741342226700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_85
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86178b32c7e5252c0800000000000000
+      internalID: -4444385994993012376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_86
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 13
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7a21076dcd2de10800000000000000
+      internalID: 2221080379808458726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_87
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 13
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8334774c0d963ccf0800000000000000
+      internalID: -233226410322869448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_88
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2416fb47bccc7a0800000000000000
+      internalID: -6355481271839145312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_89
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 21
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcfe5eddeaa1f580800000000000000
+      internalID: -8795060658663129895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rightDialogue_90
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 15
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de65a431f2f2d250800000000000000
+      internalID: 5968099574003625686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rightDialogue_0: 8681856377768528257
+      rightDialogue_1: -2163770282512274988
+      rightDialogue_10: -4042506506973806078
+      rightDialogue_11: 6968849235417156595
+      rightDialogue_12: 4084925641444157571
+      rightDialogue_13: -1752056139004459539
+      rightDialogue_14: -6852241283823470699
+      rightDialogue_15: -865334718485043520
+      rightDialogue_16: 2481330368975876849
+      rightDialogue_17: -4594555921956545477
+      rightDialogue_18: -8379362795833903682
+      rightDialogue_19: 3288823973372159186
+      rightDialogue_2: -950155860684551246
+      rightDialogue_20: -6443893809609037856
+      rightDialogue_21: -2423141645380868028
+      rightDialogue_22: 5563229990677280511
+      rightDialogue_23: 6441067698749447539
+      rightDialogue_24: 1954226320841121505
+      rightDialogue_25: -4365098591652836649
+      rightDialogue_26: -3798154439562289105
+      rightDialogue_27: -7250152258681783855
+      rightDialogue_28: 5306110164240185079
+      rightDialogue_29: 7866991004037517392
+      rightDialogue_3: -6528934803933408634
+      rightDialogue_30: 8617044078325208305
+      rightDialogue_31: -4853407044674046861
+      rightDialogue_32: 3110707252280753340
+      rightDialogue_33: 3372799649895085951
+      rightDialogue_34: -8090969391276873337
+      rightDialogue_35: -7184190078263577204
+      rightDialogue_36: -7116996816601032698
+      rightDialogue_37: 8236055868990747661
+      rightDialogue_38: -2222973783046286717
+      rightDialogue_39: 3256944575877600790
+      rightDialogue_4: 6078543743578495214
+      rightDialogue_40: 8258409921917518049
+      rightDialogue_41: -3781747848978530551
+      rightDialogue_42: 9219602455500315339
+      rightDialogue_43: -1177913296888648210
+      rightDialogue_44: 6456453339216875047
+      rightDialogue_45: 3198616961790820452
+      rightDialogue_46: 179564789157140533
+      rightDialogue_47: -2175195595813735984
+      rightDialogue_48: 6710647163392788932
+      rightDialogue_49: 4779384822935654766
+      rightDialogue_5: -7266180501500312304
+      rightDialogue_50: 3619397115970661995
+      rightDialogue_51: -4463247847299958296
+      rightDialogue_52: -1898827374048856078
+      rightDialogue_53: 1054415955693178282
+      rightDialogue_54: -8520819439502072672
+      rightDialogue_55: 4411924489252192044
+      rightDialogue_56: 7577632967878677775
+      rightDialogue_57: -4044647001925757219
+      rightDialogue_58: 685679424177550087
+      rightDialogue_59: 6483985361699875730
+      rightDialogue_6: -8913734934247241081
+      rightDialogue_60: -4851967460116795002
+      rightDialogue_61: -5884138999238008433
+      rightDialogue_62: -8959078339806732679
+      rightDialogue_63: -2054217635753122150
+      rightDialogue_64: 4630129555923873818
+      rightDialogue_65: -3696839641804898884
+      rightDialogue_66: -783489734999985981
+      rightDialogue_67: 4373130825814270307
+      rightDialogue_68: 4864808226543105098
+      rightDialogue_69: -2843850936291273752
+      rightDialogue_7: -1499589209116761745
+      rightDialogue_70: -3748412697404966274
+      rightDialogue_71: 7356536734151330876
+      rightDialogue_72: 6401664301884517634
+      rightDialogue_73: 6796102778527653463
+      rightDialogue_74: 717291138006712338
+      rightDialogue_75: 8489831955360354434
+      rightDialogue_76: 5124531213011592437
+      rightDialogue_77: 5479243841086968637
+      rightDialogue_78: 4198745467058922219
+      rightDialogue_79: -198886391906992576
+      rightDialogue_8: 8194529131825954480
+      rightDialogue_80: -2624004149519683337
+      rightDialogue_81: 4558227192192523717
+      rightDialogue_82: -4939584210273037970
+      rightDialogue_83: 4987035301896536312
+      rightDialogue_84: -1268344741342226700
+      rightDialogue_85: -4444385994993012376
+      rightDialogue_86: 2221080379808458726
+      rightDialogue_87: -233226410322869448
+      rightDialogue_88: -6355481271839145312
+      rightDialogue_89: -8795060658663129895
+      rightDialogue_9: 442669832587130171
+      rightDialogue_90: 5968099574003625686
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

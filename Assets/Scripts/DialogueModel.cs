@@ -19,6 +19,11 @@ public class ItemData
 {
     public Character character;
     public string text;
+
+    public float imageWidth;
+    public float imageHeight;
+
+    public float seconds;
 }
 
 [Serializable]
@@ -39,3 +44,4 @@ public class DialogueModel : MonoBehaviour
     
 
 }
+
