@@ -19,10 +19,13 @@ public class InputActionsController : MonoBehaviour
 
     void Start()
     {
-        if (SceneManager.GetActiveScene().name == "InterludeScene")
+        playerInput.notificationBehavior = PlayerNotifications.BroadcastMessages;
+
+        if (SceneManager.GetActiveScene().name == ConfigFile.SceneNames.Interludes)
         {
             playerInput.SwitchCurrentActionMap(girlInterludeMovementsActions);
-        }else if (SceneManager.GetActiveScene().name == "FlyingScene")
+        }
+        else if (SceneManager.GetActiveScene().name == ConfigFile.SceneNames.FlyingGameplay)
         {
             playerInput.SwitchCurrentActionMap(girlFlyingActions);
         }
