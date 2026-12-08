@@ -3237,6 +3237,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8291054454c24491d93cbef9e6498518, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FadeInFadeOut
+  loadingScreen: {fileID: 1041802865}
   volume: {fileID: 793927923}
 --- !u!114 &793927923
 MonoBehaviour:

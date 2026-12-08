@@ -6,10 +6,17 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+
 
 public class FadeInFadeOut : MonoBehaviour
 {
-    
+
+
+    [SerializeField] private GameObject loadingScreen;
     
     public Volume volume; 
 
@@ -30,6 +37,9 @@ public class FadeInFadeOut : MonoBehaviour
 
         StartCoroutine(VignetteOpen());
     }
+
+  
+
   
 
     public void CloseVignette()
@@ -82,6 +92,35 @@ public class FadeInFadeOut : MonoBehaviour
         callback?.Invoke();
 
         
+    }
+
+    public IEnumerator VignetteOpenAsync()
+    {
+
+        // Stopping a freshly created IEnumerator does nothing, so stop everything instead
+        //StopAllCoroutines();
+
+        loadingScreen.SetActive(true);
+
+        AsyncOperation operation = SceneManager.LoadSceneAsync("LoadingScreen");
+
+        vignette.intensity.overrideState = true;
+        vignette.active = true;
+        elapsedTime = 0f;
+        vignette.intensity.value = 1f;
+
+        while (!operation.isDone)
+        {
+            elapsedTime += Time.unscaledDeltaTime;
+
+            Debug.Log("Vignette opening: " + vignette.intensity.value);
+            vignette.intensity.value = Mathf.Lerp(1f, 0f, Mathf.Clamp01(elapsedTime / duration));
+            yield return null;
+        }
+
+        vignette.intensity.value = 0f;
+        loadingScreen.SetActive(false);
+
     }
 
 

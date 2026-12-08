@@ -689,8 +689,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 927, y: 0}
-  m_SizeDelta: {x: -0.23989868, y: -1.9249992}
+  m_AnchoredPosition: {x: 927, y: 2.4810035}
+  m_SizeDelta: {x: -0.24, y: 3.0379934}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &212982983
 MonoBehaviour:
@@ -6374,6 +6374,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8291054454c24491d93cbef9e6498518, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FadeInFadeOut
+  loadingScreen: {fileID: 0}
   volume: {fileID: 1215533371}
 --- !u!114 &1215533371
 MonoBehaviour:
@@ -8896,8 +8897,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.11999512, y: -4}
-  m_SizeDelta: {x: -0.23989868, y: -1.9249992}
+  m_AnchoredPosition: {x: -0.11999512, y: -1.5187073}
+  m_SizeDelta: {x: -0.24, y: 3.0375}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1725380771
 MonoBehaviour:
