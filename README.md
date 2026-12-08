@@ -21,11 +21,7 @@ The game combines platforming, side-scrolling flying mechanics, and narrative di
 
 ### Running the Game
 
-> **To be completed:** Download and launch instructions, supported platforms, and controls.
-
-### Opening the Project in Unity
-
-> **To be completed:** Required Unity and FMOD versions, setup instructions, repository clone instructions, and the initial scene to open.
+Builds for Mac and Windows, as well as the gameplay video can be viewed and downloaded here: https://drive.google.com/drive/folders/1_sI1jj5ReRzrbGk8tn54kx3-OH41NMq0?usp=sharing 
 
 ## Development Challenges
 
