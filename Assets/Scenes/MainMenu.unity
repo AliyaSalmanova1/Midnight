@@ -2795,7 +2795,7 @@ MonoBehaviour:
   - name: 'Level 2: Anxiety'
     miniLevels:
     - duration: 5
-      intervalAfter: 1
+      intervalAfter: 0.7
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: -5
@@ -2803,7 +2803,7 @@ MonoBehaviour:
       weatherSpawnerActivationInterval: 1
       weatherSpawnerDeactivationInterval: 1
     - duration: 10
-      intervalAfter: 1
+      intervalAfter: 0.7
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: -5
@@ -2811,7 +2811,7 @@ MonoBehaviour:
       weatherSpawnerActivationInterval: 1
       weatherSpawnerDeactivationInterval: 1
     - duration: 15
-      intervalAfter: 1
+      intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
       weatherActionLeftSpeed: -5
@@ -2822,8 +2822,8 @@ MonoBehaviour:
     miniLevels:
     - duration: 5
       intervalAfter: 0.5
-      weatherActionIntervalMin: 1
-      weatherActionIntervalMax: 3
+      weatherActionIntervalMin: 0.9
+      weatherActionIntervalMax: 2
       weatherActionLeftSpeed: 0
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1

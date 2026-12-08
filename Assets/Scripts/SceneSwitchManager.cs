@@ -13,6 +13,7 @@ public class SceneSwitchManager : MonoBehaviour
 
     void Start()
     {
+        //find the fade controller if the scene did not wire it up
         if (fadeInFadeOut == null)
         {
             fadeInFadeOut = FindAnyObjectByType<FadeInFadeOut>();
@@ -22,6 +23,7 @@ public class SceneSwitchManager : MonoBehaviour
     
     public void StartInterlude()
     {
+        //fade first so the scene change doesn't happen in the middle of the screen
         Debug.Log("in start interlude");
         fadeInFadeOut.StartCoroutine(fadeInFadeOut.VignetteClose(() => SceneManager.LoadScene(Config.config.interludeScene)));
         
@@ -29,6 +31,7 @@ public class SceneSwitchManager : MonoBehaviour
 
     public void StartFlyingGameplay()
     {
+        //use the same fade for the handoff into flying gameplay
         Debug.Log("in start flying gameplay");
 
         fadeInFadeOut.StartCoroutine(fadeInFadeOut.VignetteClose(() => SceneManager.LoadScene(Config.config.flyingGameplayScene)));
@@ -36,6 +39,7 @@ public class SceneSwitchManager : MonoBehaviour
 
     public void GoToMainMenu()
     {
+        //return to the menu only after the screen is covered
         fadeInFadeOut.StartCoroutine(fadeInFadeOut.VignetteClose(() => SceneManager.LoadScene(Config.config.mainmenuScene)));
     }
 
@@ -43,6 +47,7 @@ public class SceneSwitchManager : MonoBehaviour
 
     public void ExitGame()
     {
+        //close the game after the transition finishes
         fadeInFadeOut.StartCoroutine(fadeInFadeOut.VignetteClose(() => CloseGame()));
  
     }
@@ -50,9 +55,10 @@ public class SceneSwitchManager : MonoBehaviour
     public void CloseGame()
     {
         #if UNITY_EDITOR
+        //stop play mode in the editor instead of quitting the editor itself
         UnityEditor.EditorApplication.isPlaying = false;
         #else
-        // If running in a standalone build
+        //standalone builds can quit directly
         Application.Quit();
         #endif
     }

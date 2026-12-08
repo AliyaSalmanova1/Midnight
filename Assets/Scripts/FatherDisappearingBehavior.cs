@@ -7,6 +7,7 @@ public class FatherDisappearingBehavior : MonoBehaviour
 
     public void DestroyFather()
     {
+        //the dialogue controller calls this after the last father line
         Destroy(father);
     }
 }

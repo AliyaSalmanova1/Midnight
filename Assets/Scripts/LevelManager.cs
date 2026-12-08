@@ -27,6 +27,7 @@ public class LevelManager : MonoBehaviour
     
     void Start()
     {
+        //fill any scene references that were left empty in the inspector
         if (!levelUI)
         {
             levelUI = FindAnyObjectByType<LevelUI>();
@@ -44,9 +45,10 @@ public class LevelManager : MonoBehaviour
 
         
 
+        //mini-level timers only run during the flying part of a level
         if (SceneManager.GetActiveScene().name == Config.config.flyingGameplayScene)
         {
-
+            //pick the matching weather manager and turn the others off first
             miniLevelManager.StopAllMiniLevelCoroutines();
             levelUI.UpdateLevelUI();
 
@@ -62,6 +64,7 @@ public class LevelManager : MonoBehaviour
 
 
           
+            //the first mini-level begins as soon as the flying scene is ready
             StartCoroutine(miniLevelManager.StartMiniLevelTimeCount());
         }
         Debug.Log(SceneManager.GetActiveScene().name);
@@ -75,6 +78,7 @@ public class LevelManager : MonoBehaviour
 
     public void IncrementLevel()
     {
+        //level indexes are stored in playerprefs and advance after a full level
         int level = PlayerPrefs.GetInt("CurrentLevel");
 
         
@@ -90,6 +94,7 @@ public class LevelManager : MonoBehaviour
 
     public void IncrementInterlude()
     {
+        //keep the config object and saved progression in sync
         Config.config.currentInterlude++;
         PlayerPrefs.SetInt("CurrentInterlude", Config.config.currentInterlude);
     }

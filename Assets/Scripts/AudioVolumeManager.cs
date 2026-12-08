@@ -22,7 +22,7 @@ public class AudioVolumeManager : MonoBehaviour
 
     void Start()
     {
-
+        //grab the current bus levels so the menu starts close to the active mix
         masterVCA = RuntimeManager.GetVCA(masterVCAPath);
         musicVCA = RuntimeManager.GetVCA(musicVCAPath);
         sfxVCA = RuntimeManager.GetVCA(sfxVCAPath);
@@ -40,19 +40,21 @@ public class AudioVolumeManager : MonoBehaviour
 
     public void SetMasterVolume()
     {
+        //send the master slider value straight to the master bus
         masterVCA.setVolume(masterSlider.value);
 
     }
 
     public void SetMusicVolume()
     {
-
+        //keep music volume separate from the rest of the mix
         musicVCA.setVolume(musicSlider.value);
 
     }
 
     public void SetSFXVolume()
     {
+        //this slider only affects sound effects
         sfxVCA.setVolume(sfxSlider.value);
 
 

@@ -24,6 +24,7 @@ public class DialogueController : MonoBehaviour
 
     void Start()
     {
+        //these references can be filled from the inspector, but find them if they weren't
         fatherDisappearingBehavior = FindAnyObjectByType<FatherDisappearingBehavior>();
         inputActionsController = FindAnyObjectByType<InputActionsController>();
 
@@ -34,6 +35,7 @@ public class DialogueController : MonoBehaviour
         }
     }
 
+    //start the conversation only when the player reaches this trigger
     void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Girl"))
@@ -45,6 +47,7 @@ public class DialogueController : MonoBehaviour
 
     void StartDialogueCoroutine()
     {
+        //lock movement while the lines advance; it gets turned back on at the end
         inputActionsController.DisableInputActions();
         StartCoroutine(SwitchDialogueAutomatically());
     }
@@ -55,13 +58,13 @@ public class DialogueController : MonoBehaviour
 
     IEnumerator SwitchDialogueAutomatically()
     {
-
+        //playerprefs keeps track of which interlude's dialogue to show
         int interludeIndex = PlayerPrefs.GetInt("CurrentInterlude");
         
 
         while (dialogueModel.dialogueIndex < dialogueModel.dialogueGroups[interludeIndex].dialogues.Count)
         {
-            
+            //show the current line using the matching character's layout
             switch (dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].character)
             {
                 case Character.DAUGHTER: 
@@ -80,6 +83,7 @@ public class DialogueController : MonoBehaviour
 
             if (dialogueModel.dialogueIndex == dialogueModel.dialogueGroups[interludeIndex].dialogues.Count)
             {
+                //clear the last line and restore walking before leaving the coroutine
                 fatherDisappearingBehavior.DestroyFather();
                 dialogueUI.ClearDialogue();
                 inputActionsController.EnableGirlInterludeMovements();
@@ -89,6 +93,7 @@ public class DialogueController : MonoBehaviour
             }
             else
             {
+                //each line can have its own pause before the next one appears
                 yield return new WaitForSeconds(dialogueModel.dialogueGroups[interludeIndex].dialogues[dialogueModel.dialogueIndex].seconds);
 
             }

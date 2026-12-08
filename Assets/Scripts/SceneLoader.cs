@@ -10,18 +10,20 @@ public class SceneLoader : MonoBehaviour
 
     public void LoadScene(string sceneName)
     {
+        //keep the button or trigger call separate from the loading routine
         StartCoroutine(LoadSceneCoroutine(sceneName));
     }
 
     private IEnumerator LoadSceneCoroutine(string sceneName)
     {
+        //show the overlay before the async scene operation begins
         loadingScreen.SetActive(true);
 
         AsyncOperation operation = SceneManager.LoadSceneAsync(sceneName);
 
         while (!operation.isDone)
         {
-            // Unity caps loading progress at 0.9 before scene activation
+            //unity caps loading progress at 0.9 before scene activation
             float progress = Mathf.Clamp01(operation.progress / 0.9f);
             
             if (progressBar != null)
@@ -32,7 +34,7 @@ public class SceneLoader : MonoBehaviour
             yield return null;
         }
 
-        // Hide the screen if this object persists via DontDestroyOnLoad
+        //hide the overlay if this object persists via dontdestroyonload
         loadingScreen.SetActive(false);
     }
 }

@@ -17,6 +17,7 @@ public class LightningMovementBehavior : WeatherMovementBehavior
 
     public override void Start()
     {
+        //keep the hitbox off while the strike is dim.
         collider_2D = GetComponent<Collider2D>();
         collider_2D.enabled = false;
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -29,9 +30,11 @@ public class LightningMovementBehavior : WeatherMovementBehavior
 
     public override void MakeWeatherMove(float weatherActionLeftSpeed, float weatherActionFallSpeed)
     {
+        //lightning uses its timed strike instead of the shared movement speeds.
         StartCoroutine(MakeLightningStrike());
     }
 
+    //wait through the warning, then turn on the flash and hitbox.
     public IEnumerator MakeLightningStrike()
     {
 
@@ -43,6 +46,7 @@ public class LightningMovementBehavior : WeatherMovementBehavior
 
 
         collider_2D.enabled = true;
+        //leave the hitbox active for its configured window, then remove the strike.
         yield return new WaitForSeconds(Config.config.timeToDestroyLightningStrike);
         Destroy(gameObject);
 

@@ -16,13 +16,13 @@ public class TimedWeatherPrefabSpawner : MonoBehaviour
 
     private void OnEnable()
     {
-        // Start spawning whenever this object is activated.
+        //start spawning whenever this object is activated
         spawnCoroutine = StartCoroutine(Spawn());
     }
 
     private void OnDisable()
     {
-        // Stop spawning when this object is disabled.
+        //stop spawning when this object is disabled
         if (spawnCoroutine != null)
         {
             StopCoroutine(spawnCoroutine);
@@ -34,6 +34,7 @@ public class TimedWeatherPrefabSpawner : MonoBehaviour
     {
         while (true)
         {
+            //a missing prefab is allowed while the spawner is being set up
             if (prefab != null)
             {
                 Instantiate(
@@ -43,7 +44,7 @@ public class TimedWeatherPrefabSpawner : MonoBehaviour
                 );
             }
 
-            // Ensure the minimum and maximum are valid.
+            //swap the bounds if they were entered in the wrong order
             float min = Mathf.Min(
                 minSpawnInterval, maxSpawnInterval
             );

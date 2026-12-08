@@ -14,6 +14,7 @@ public class MenuButtonAbstractManager : MonoBehaviour
     [SerializeField] protected GameObject creditsCanvas;
 
 
+    //use a scene-level fallback when the inspector reference is empty.
     void Start()
     {
         if (!sceneSwitchManager)
@@ -22,18 +23,20 @@ public class MenuButtonAbstractManager : MonoBehaviour
         }
     }
 
+    //start the intro flow after giving the click some audio feedback.
     public virtual void StartNewGame()
     {
         PlayOnClickSound();
         sceneSwitchManager.StartInterlude();
     }
 
+    //keep click feedback here while the continue flow is still pending.
     public virtual void ContinueGame()
     {
         PlayOnClickSound();
-        //to write
     }
 
+    //open the requested panel; menu-specific managers can close other panels first.
     public virtual void ClickNewCanvasButton(GameObject canvasToOpen)
     {
         PlayOnClickSound();
@@ -43,6 +46,7 @@ public class MenuButtonAbstractManager : MonoBehaviour
         
     }
 
+    //close the shared settings panels.
     public virtual void DisableAllCanvases()
     {
         
@@ -50,12 +54,14 @@ public class MenuButtonAbstractManager : MonoBehaviour
         creditsCanvas.SetActive(false);
     }
 
+    //leave through the scene manager so the platform-specific exit stays centralized.
     public void ExitGame()
     {
         PlayOnClickSound();
         sceneSwitchManager.ExitGame();
     }
 
+    //keep all menu click sounds on the same event.
     protected void PlayOnClickSound()
     {
         RuntimeManager.PlayOneShot(uiClickSound);

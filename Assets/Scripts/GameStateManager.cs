@@ -23,6 +23,7 @@ public class GameStateManager : MonoBehaviour
 
     void Start()
     {
+        //the interlude starts with walking controls enabled
         playerInput.SwitchCurrentActionMap(girlInterludeMovements);
     }
 

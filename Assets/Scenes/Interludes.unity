@@ -9411,18 +9411,17 @@ MonoBehaviour:
     - character: 0
       text: 'It seems so. I didn''t paint all of this for no reason. '
       imageWidth: 40
-      imageHeight: 30
+      imageHeight: 27
       seconds: 4
     - character: 0
       text: 'But enough about my former work. How are you?  '
       imageWidth: 45
-      imageHeight: 25
+      imageHeight: 27
       seconds: 4
     - character: 1
-      text: 'I don''t know how to answer that question. You know I can never lie
-        to you. And I haven''t been doing that well now. '
+      text: 'I don''t know how to answer that question.... '
       imageWidth: 40
-      imageHeight: 50
+      imageHeight: 40
       seconds: 4
     - character: 1
       text: 'I don''t want to live anymore.  '
@@ -9430,13 +9429,12 @@ MonoBehaviour:
       imageHeight: 50
       seconds: 4
     - character: 0
-      text: 'At least you''re always honest with me. It''s better than repressing
-        everything you feel from those who want to listen. '
+      text: 'Tell me what happened... '
       imageWidth: 50
       imageHeight: 50
       seconds: 4
     - character: 1
-      text: 'I can''t deal with my emotions anymore. I feel so much... pain.  '
+      text: 'I can''t deal with my emotions anymore. I just feel so much pain.  '
       imageWidth: 50
       imageHeight: 50
       seconds: 4
@@ -9445,13 +9443,13 @@ MonoBehaviour:
         and spend time with you.  "
       imageWidth: 50
       imageHeight: 50
-      seconds: 4
+      seconds: 5
     - character: 0
       text: "I\u2019ll tell you what\u2026 I didn\u2019t paint this painting for
         no reason. This one in particular has a special meaning. I made it for you.  "
       imageWidth: 50
       imageHeight: 50
-      seconds: 4
+      seconds: 5
     - character: 0
       text: 'This painting is meant to show you what great fortitude you actually
         have.  '
@@ -9464,11 +9462,16 @@ MonoBehaviour:
       imageHeight: 10
       seconds: 2
     - character: 0
-      text: 'After I explain this to you, I will disappear, and you will go on a
-        journey with a friend. It will be an adventure and a challenge.  '
+      text: 'Here you will go on a journey with a friend. It will be an adventure
+        and a challenge.  '
       imageWidth: 50
       imageHeight: 50
-      seconds: 4
+      seconds: 5
+    - character: 1
+      text: 'However before that, I will have to leave. '
+      imageWidth: 20
+      imageHeight: 10
+      seconds: 1
     - character: 0
       text: "Be careful and confident, and\u2026 stay clear from the rain.  "
       imageWidth: 50

@@ -16,6 +16,7 @@ public class FlyingGameplayStarter : MonoBehaviour
 
     void Start()
     {
+        //find scene references when they haven't been wired in the inspector
         sceneSwitchManager = FindAnyObjectByType<SceneSwitchManager>();
 
         if (!levelManager)
@@ -31,6 +32,7 @@ public class FlyingGameplayStarter : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Girl"))
         {
+            //the final interlude returns to the menu; otherwise continue into flight
             int currentInterludeIndex = PlayerPrefs.GetInt("CurrentInterlude");
 
             if (currentInterludeIndex == Config.config.maxInterludeIndex)

@@ -15,6 +15,7 @@ public class LevelUI : MonoBehaviour
 
     public void UpdateLevelUI()
     {
+        //show the current level name when the saved index is valid
         Debug.Log("Updating level UI");
 
         if (PlayerPrefs.GetInt("CurrentLevel", 0) < Config.config.levels.Count)
@@ -26,11 +27,12 @@ public class LevelUI : MonoBehaviour
     public void UpdateMiniLevelUI()
     {
         Debug.Log("Updating mini level UI: " + PlayerPrefs.GetInt("CurrentMiniLevel", 1));
+        //progress is stored from zero, but the label should start at one
         miniLevelText.text = "Mini level: " + (PlayerPrefs.GetInt("CurrentMiniLevel", 1) + 1);
     }
 
     public void ClearMiniLevelUI(){
-
+        //clear the break screen when the next mini-level starts
         miniLevelText.text = "";
     }
 
