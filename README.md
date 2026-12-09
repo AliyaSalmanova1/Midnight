@@ -282,9 +282,11 @@ There are still quite a few things from my original game design document that I 
 
 Some of the features I would like to work on include:
 
-- **Improving dialogue UI:** I'm been having a problem with the text sometimes overflowing its boxes, and a priority would be to figure out a different way to solve this issue. 
+- **Allowing to start from any level in the Unity Editor:** This would make it easier for me to test each part of the game separately.
+- **Improving dialogue UI:** I'm been having a problem with the text sometimes overflowing its boxes, and a priority would be to figure out a different way to solve this issue.
+- **More QA testing:** Perhaps I could get some friends to play the game to see if they will run into any bugs that I don't run into as I know how to play the game. 
 - **Collectibles and achievements:** Implementing a collectible system where the player can collect items that represent gifts the girl received from her father in real life. I would also like to create a separate UI where the player can view all the items they have collected throughout the game.
-- **Additional flying obstacles:** Implementing towers with openings that the player has to fly through, adding more variety to the flying gameplay beyond the weather obstacles.
+- **Additional flying obstacles:** Perhaps implementing towers with openings that the player has to fly through, adding more variety to the flying gameplay beyond the weather obstacles.
 - **Additional mini level:** Creating the bonus mini level that was mentioned in the original game design document, where the player has the opportunity to obtain additional collectibles.
 - **Platforming mechanics:** Expanding the walking interludes to include jumping and more opportunities to explore and interact with the environment.
 - **Ending sequence:** Further developing the final scene where the girl says goodbye to her father and walks through the picture frame that leads back to her bedroom.
