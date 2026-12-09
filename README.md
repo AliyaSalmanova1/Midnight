@@ -79,7 +79,7 @@ Another thing I struggled with was manually adjusting the width and height of th
 
 I experimented with Unity's Content Size Fitter component, but also ran into issues with the text wrapping incorrectly.
 
-I eventually implemented a system that dynamically adjusts the size of the dialogue box based on the dimensions of the text. I used `LayoutRebuilder.ForceRebuildLayoutImmediate()` to ensure that the text layout was updated before retrieving its dimensions.
+I eventually implemented a system that dynamically adjusts the size of the dialogue box based on the dimensions of the text. I used `LayoutRebuilder.ForceRebuildLayoutImmediate()` to ensure that the text layout was updated before retrieving its dimensions. However, I am still noticing problems with it, such as some text still being a bit longer than its dialogue box, so I have yet to come up with a better way to accomplish what i would like to through research and gaining more understanding on this. 
 
 ### Structuring Levels and Mini-Levels
 
@@ -282,6 +282,7 @@ There are still quite a few things from my original game design document that I 
 
 Some of the features I would like to work on include:
 
+- **Improving dialogue UI:** I'm been having a problem with the text sometimes overflowing its boxes, and a priority would be to figure out a different way to solve this issue. 
 - **Collectibles and achievements:** Implementing a collectible system where the player can collect items that represent gifts the girl received from her father in real life. I would also like to create a separate UI where the player can view all the items they have collected throughout the game.
 - **Additional flying obstacles:** Implementing towers with openings that the player has to fly through, adding more variety to the flying gameplay beyond the weather obstacles.
 - **Additional mini level:** Creating the bonus mini level that was mentioned in the original game design document, where the player has the opportunity to obtain additional collectibles.
@@ -291,7 +292,7 @@ Some of the features I would like to work on include:
 - **Gameplay balancing:** Spending more time playtesting and adjusting the duration, difficulty, and pacing of each level to make the gameplay more engaging.
 - **Save system:** Expanding the existing save system to also keep track of collectibles and achievements.
 
-My first priorities would be finishing the art and implementing the collectible system, followed by expanding the gameplay and polishing the overall experience.
+My first priorities would be fixing the dialogue UI, then finishing the art and implementing the collectible system, followed by expanding the gameplay and polishing the overall experience.
 
 My ultimate goal is to get *Midnight* to a point where I feel comfortable releasing it on Steam. Ideally, I would like to accomplish this before I graduate at the end of next semester, in Spring 2027. I want the game to feel like a polished product rather than just a semester project. I would also love for *Midnight* to become a part of my game development portfolio, as it brings together several of my interests and skills, including programming, game design, visual art, and music composition.
 
