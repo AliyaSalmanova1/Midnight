@@ -11,7 +11,7 @@
 
 ## About the Game
 
-*Midnight* is a 2D narrative-driven adventure game about emotional resilience. The game is about a young girl who falls into a lucid dream set inside one of her late father's paintings. In this dream world, she gets to interact with her father who is in the form of a talking stone statue, and he tells her that she will go on a journey to overcome her emotional struggles in this painted world.
+*Midnight* is a 2D narrative-driven adventure game about emotional resilience. The main character is a young girl who falls into a lucid dream set inside one of her late father's paintings. In this dream world, she gets to interact with her father who is in the form of a talking stone statue, and he tells her that she will go on a journey to overcome her emotional struggles in this painted world.
 
 The game combines platforming, side-scrolling flying mechanics, and narrative dialogue. The player travels through a fantasy world on the back of a giant swan, overcoming different weather obstacles, including rain, lightning, and wind. Each type of weather represents a different emotion that the protagonist must confront - sadness, anger, and despair.
 
@@ -21,11 +21,9 @@ The game combines platforming, side-scrolling flying mechanics, and narrative di
 
 ### Running the Game
 
-> **To be completed:** Download and launch instructions, supported platforms, and controls.
+Builds for Mac and Windows, as well as the gameplay video can be viewed and downloaded here: https://drive.google.com/drive/folders/1_sI1jj5ReRzrbGk8tn54kx3-OH41NMq0?usp=sharing 
 
-### Opening the Project in Unity
-
-> **To be completed:** Required Unity and FMOD versions, setup instructions, repository clone instructions, and the initial scene to open.
+Additional documentation: https://drive.google.com/drive/folders/1LOKD5Azv7VfOqcOVq5t3pwKu8qy1Ee4h?usp=sharing 
 
 ## Development Challenges
 
@@ -81,7 +79,7 @@ Another thing I struggled with was manually adjusting the width and height of th
 
 I experimented with Unity's Content Size Fitter component, but also ran into issues with the text wrapping incorrectly.
 
-I eventually implemented a system that dynamically adjusts the size of the dialogue box based on the dimensions of the text. I used `LayoutRebuilder.ForceRebuildLayoutImmediate()` to ensure that the text layout was updated before retrieving its dimensions.
+I eventually implemented a system that dynamically adjusts the size of the dialogue box based on the dimensions of the text. I used `LayoutRebuilder.ForceRebuildLayoutImmediate()` to ensure that the text layout was updated before retrieving its dimensions. However, I am still noticing problems with it, such as some text still being a bit longer than its dialogue box, so I have yet to come up with a better way to accomplish what i would like to through research and gaining more understanding on this. 
 
 ### Structuring Levels and Mini-Levels
 
@@ -91,7 +89,7 @@ To solve this, I created two custom data classes, `LevelConfig` and `MiniLevelCo
 
 ### Pause Menu and Vignette Transition Bug
 
-Throughout this project, I also learned more about Unity's post-processing system, how to modify Volume components through code, and how to use coroutines to gradually change their values.
+Throughout this project, I also learned more about Unity's post-processing system, how to modify Volume components through code.
 
 An issue I ran into was when trying to transition from the pause menu back to the main menu using the vignette effect. When the game was paused, `Time.timeScale` was set to 0, which meant that `Time.deltaTime` also became 0. Since I was using `Time.deltaTime` to gradually increase the intensity of the vignette, the coroutine was still running, but the intensity was no longer changing. As a result, the transition would never finish and the next scene would never load. I solved this by using `Time.unscaledDeltaTime` instead, which is independent of the game's time scale.
 
@@ -145,7 +143,7 @@ public IEnumerator MakeLightningStrike()
 }
 ```
 
-The weather system also randomizes the order in which spawners are activated and the amount of time between each obstacle spawn, making the gameplay less predictable.
+The weather system also randomizes the order in which spawners are activated, making the gameplay less predictable.
 
 ### Dialogue System and MVC Architecture
 
@@ -183,7 +181,7 @@ public class DialogueGroup
 }
 ```
 
-This made it much easier to make changes to the dialogue throughout the development of the game without having to touch the logic behind it.
+This made it much easier to make changes to the dialogue throughout the development of the game.
 
 ### Player Death Sequence
 
@@ -255,7 +253,7 @@ void Update()
 }
 ```
 
-This was particularly interesting to me because I had not worked much with UV coordinates before. It was a relatively simple way to create the feeling of continuous movement during the flying gameplay
+This was interesting to me because I had not worked much with UV coordinates before. It was a relatively simple way to create the feeling of continuous movement during the flying gameplay
 
 ### FMOD Integration
 
@@ -280,12 +278,15 @@ This also allowed me to keep the audio management separate from the rest of the 
 
 ## Future Development Plans
 
-There are still quite a few things from my original game design document that I did not get to implement within the timeframe of this semester. I definitely want to continue working on this game beyond this course, both in terms of gameplay and the art.
+There are still quite a few things from my original game design document that I did not get to implement within the timeframe of this semester. I would like to continue working on the game over winter break and throughout the next semester.
 
 Some of the features I would like to work on include:
 
+- **Allowing to start from any level in the Unity Editor:** This would make it easier for me to test each part of the game separately.
+- **Improving dialogue UI:** I'm been having a problem with the text sometimes overflowing its boxes, and a priority would be to figure out a different way to solve this issue.
+- **More QA testing:** Perhaps I could get some friends to play the game to see if they will run into any bugs that I don't run into as I know how to play the game. 
 - **Collectibles and achievements:** Implementing a collectible system where the player can collect items that represent gifts the girl received from her father in real life. I would also like to create a separate UI where the player can view all the items they have collected throughout the game.
-- **Additional flying obstacles:** Implementing towers with openings that the player has to fly through, adding more variety to the flying gameplay beyond the weather obstacles.
+- **Additional flying obstacles:** Perhaps implementing towers with openings that the player has to fly through, adding more variety to the flying gameplay beyond the weather obstacles.
 - **Additional mini level:** Creating the bonus mini level that was mentioned in the original game design document, where the player has the opportunity to obtain additional collectibles.
 - **Platforming mechanics:** Expanding the walking interludes to include jumping and more opportunities to explore and interact with the environment.
 - **Ending sequence:** Further developing the final scene where the girl says goodbye to her father and walks through the picture frame that leads back to her bedroom.
@@ -293,9 +294,9 @@ Some of the features I would like to work on include:
 - **Gameplay balancing:** Spending more time playtesting and adjusting the duration, difficulty, and pacing of each level to make the gameplay more engaging.
 - **Save system:** Expanding the existing save system to also keep track of collectibles and achievements.
 
-I would like to continue working on the game over winter break and throughout the next semester. My first priorities would be finishing the art and implementing the collectible system, followed by expanding the gameplay and polishing the overall experience.
+My first priorities would be fixing the dialogue UI, then finishing the art and implementing the collectible system, followed by expanding the gameplay and polishing the overall experience.
 
-My ultimate goal is to get *Midnight* to a point where I feel comfortable releasing it on Steam. Ideally, I would like to accomplish this before I graduate at the end of next semester, in Spring 2027. I want the game to feel like a polished experience rather than just a semester project. This would involve finishing all the artwork myself, implementing the remaining gameplay features, refining the narrative, and spending a significant amount of time playtesting, and balancing. I would also love for *Midnight* to become a significant part of my game development portfolio, as it brings together several of my interests and skills, including programming, game design, visual art, and music composition.
+My ultimate goal is to get *Midnight* to a point where I feel comfortable releasing it on Steam. Ideally, I would like to accomplish this before I graduate at the end of next semester, in Spring 2027. I want the game to feel like a polished product rather than just a semester project. I would also love for *Midnight* to become a part of my game development portfolio, as it brings together several of my interests and skills, including programming, game design, visual art, and music composition.
 
 ## Reflection
 
@@ -311,9 +312,9 @@ I also learned how to coordinate multiple coroutines. For example, in `MiniLevel
 
 I developed a better understanding of when it is appropriate to use Singletons. In my project, I used a Singleton to give different classes access to configuration variables, such as movement speeds, weather parameters, and scene names. I also learned how `DontDestroyOnLoad()` can be used to preserve an object across scene transitions.
 
-At the same time, I became more aware of why using too many Singletons can be problematic, particularly in terms of dependencies between classes.
+At the same time, I became more aware of why using too many Singletons can be problematic in terms of dependencies between classes.
 
-I also practiced using namespaces to organize related classes. I now have a better understanding of the purpose of namespaces and when it would be beneficial to use them.
+I also practiced using namespaces to organize related classes. I have a better understanding of the purpose of namespaces and when it would be beneficial to use them now.
 
 ### Actions and Events in C#
 
@@ -321,7 +322,7 @@ I spent some time learning about Actions, delegates, and Events in C# and experi
 
 One example where I found Actions particularly useful was in my `VignetteClose()` coroutine. By passing an `Action` as a parameter, I could specify what should happen after the transition finished. This allowed me to reuse the same coroutine for different scene transitions.
 
-I also experimented with Events and the publisher-subscriber pattern. While I did not end up incorporating Events extensively into my project, I am glad I experimented with them, as I now have a better understanding of how they can help different systems interact without being directly dependent on one another.
+I also experimented with Events and the publisher-subscriber pattern. While I did not end up incorporating Events extensively into my project, I am glad I experimented with them, as I have a better understanding of how they can help different systems interact without being directly dependent on one another now.
 
 ### GameObject Hierarchy and Rendering Order
 
