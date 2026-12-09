@@ -22,6 +22,7 @@ The game combines platforming, side-scrolling flying mechanics, and narrative di
 ### Running the Game
 
 Builds for Mac and Windows, as well as the gameplay video can be viewed and downloaded here: https://drive.google.com/drive/folders/1_sI1jj5ReRzrbGk8tn54kx3-OH41NMq0?usp=sharing 
+(For both builds, you just unzip the compressed file. For the Windows build specifically, you'll have to also go into the folder and click on the .exe file)
 
 Additional documentation: https://drive.google.com/drive/folders/1LOKD5Azv7VfOqcOVq5t3pwKu8qy1Ee4h?usp=sharing 
 
