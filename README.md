@@ -3,7 +3,7 @@
 ## Table of Contents
 
 - [About the Game](#about-the-game)
-- [Getting Started](#getting-started)
+- [Launching The Game](#getting-started)
 - [Development Challenges](#development-challenges)
 - [Features to Highlight](#features-to-highlight)
 - [Future Development Plans](#future-development-plans)
