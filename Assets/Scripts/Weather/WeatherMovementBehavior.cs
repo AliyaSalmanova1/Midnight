@@ -32,6 +32,7 @@ public class WeatherMovementBehavior : MonoBehaviour
     //keep the weather piece moving at the supplied speed until it is destroyed.
     public IEnumerator MoveWeatherAction(float weatherActionLeftSpeed, float weatherActionFallSpeed)
     {
+  
         if (!rigidbody2D)
         {
             //cache the component on first use if it wasn't assigned in the inspector.

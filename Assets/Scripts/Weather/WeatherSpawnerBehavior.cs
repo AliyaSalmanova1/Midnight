@@ -29,9 +29,20 @@ public class WeatherSpawnerBehavior : MonoBehaviour
 
             WeatherMovementBehavior moveWeatherAction = rainDrop.GetComponent<WeatherMovementBehavior>();
 
+            if (!moveWeatherAction.enabled || !moveWeatherAction.gameObject.activeInHierarchy)
+            {
+                moveWeatherAction.gameObject.SetActive(true);
+                moveWeatherAction.enabled = true;
+            }
+
+            if (weatherPiecePrefab.GetComponent<SpriteRenderer>().enabled == false){
+                weatherPiecePrefab.GetComponent<SpriteRenderer>().enabled = true;
+            }
+                
+                
             //start the new drop with the requested drift and fall speed.
             moveWeatherAction.MakeWeatherMove(weatherActionLeftSpeed, weatherActionFallSpeed);
-     
+    
             yield return new WaitForSeconds(randomAmountOfSecs);
         }
     }

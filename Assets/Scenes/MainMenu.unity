@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 61.73001, y: -9.833954}
+  m_AnchoredPosition: {x: 61.73001, y: -9.834198}
   m_SizeDelta: {x: 194.87, y: 32.940186}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &33702783
@@ -2749,7 +2749,7 @@ MonoBehaviour:
   interludeScene: Interludes
   flySpeed: 6
   walkSpeed: 10
-  scrollSpeed: 0.8
+  scrollSpeed: 0.6
   secondsBetweenWindMin: 1
   secondsBetweenWindMax: 3
   windMoveLeftSpeed: 1
@@ -2794,33 +2794,33 @@ MonoBehaviour:
       weatherSpawnerDeactivationInterval: 0.2
   - name: 'Level 2: Anxiety'
     miniLevels:
-    - duration: 5
-      intervalAfter: 0.7
-      weatherActionIntervalMin: 1
-      weatherActionIntervalMax: 3
-      weatherActionLeftSpeed: -5
-      weatherActionFallSpeed: 0
-      weatherSpawnerActivationInterval: 1
-      weatherSpawnerDeactivationInterval: 1
-    - duration: 10
-      intervalAfter: 0.7
-      weatherActionIntervalMin: 1
-      weatherActionIntervalMax: 3
-      weatherActionLeftSpeed: -5
-      weatherActionFallSpeed: 0
-      weatherSpawnerActivationInterval: 1
-      weatherSpawnerDeactivationInterval: 1
-    - duration: 15
+    - duration: 20
       intervalAfter: 0.5
-      weatherActionIntervalMin: 1
-      weatherActionIntervalMax: 3
+      weatherActionIntervalMin: 3.2
+      weatherActionIntervalMax: 5
+      weatherActionLeftSpeed: -5
+      weatherActionFallSpeed: 0
+      weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 1
+    - duration: 25
+      intervalAfter: 0.5
+      weatherActionIntervalMin: 2.9
+      weatherActionIntervalMax: 5
+      weatherActionLeftSpeed: -5
+      weatherActionFallSpeed: 0
+      weatherSpawnerActivationInterval: 1
+      weatherSpawnerDeactivationInterval: 1
+    - duration: 35
+      intervalAfter: 0.5
+      weatherActionIntervalMin: 2.9
+      weatherActionIntervalMax: 4.5
       weatherActionLeftSpeed: -5
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
       weatherSpawnerDeactivationInterval: 1
   - name: 'Level 3: Anger'
     miniLevels:
-    - duration: 5
+    - duration: 20
       intervalAfter: 0.5
       weatherActionIntervalMin: 0.9
       weatherActionIntervalMax: 2
@@ -2828,7 +2828,7 @@ MonoBehaviour:
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
       weatherSpawnerDeactivationInterval: 0.2
-    - duration: 10
+    - duration: 25
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
@@ -2836,7 +2836,7 @@ MonoBehaviour:
       weatherActionFallSpeed: 0
       weatherSpawnerActivationInterval: 1
       weatherSpawnerDeactivationInterval: 0.2
-    - duration: 15
+    - duration: 35
       intervalAfter: 0.5
       weatherActionIntervalMin: 1
       weatherActionIntervalMax: 3
@@ -7917,7 +7917,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -4.0000305}
+  m_AnchoredPosition: {x: 0, y: -4.0001526}
   m_SizeDelta: {x: 0, y: 44.60608}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1621286169

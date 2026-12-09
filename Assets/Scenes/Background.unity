@@ -8763,223 +8763,223 @@ MonoBehaviour:
   - dialogues:
     - character: 1
       text: Father?
-      imageWidth: 30
-      imageHeight: 10
+      imageWidth: 28
+      imageHeight: 14
       seconds: 1
     - character: 0
       text: Jesus, haven't you grown.
-      imageWidth: 40
-      imageHeight: 15
+      imageWidth: 48
+      imageHeight: 24
       seconds: 2
     - character: 1
       text: Where am I? Wait... It looks like my favorite painting of yours.
-      imageWidth: 45
+      imageWidth: 44
       imageHeight: 30
-      seconds: 3
+      seconds: 5
     - character: 1
       text: 'Am I in a lucid dream? '
-      imageWidth: 30
-      imageHeight: 10
-      seconds: 2
+      imageWidth: 32
+      imageHeight: 18
+      seconds: 2.5
     - character: 0
       text: 'It seems so. I didn''t paint all of this for no reason. '
-      imageWidth: 40
+      imageWidth: 56
       imageHeight: 30
-      seconds: 4
+      seconds: 4.5
     - character: 0
       text: 'But enough about my former work. How are you?  '
-      imageWidth: 45
-      imageHeight: 25
-      seconds: 4
+      imageWidth: 54
+      imageHeight: 30
+      seconds: 3.5
     - character: 1
       text: 'I don''t know how to answer that question. You know I can never lie
         to you. And I haven''t been doing that well now. '
-      imageWidth: 40
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 58
+      imageHeight: 30
+      seconds: 8.5
     - character: 1
       text: 'I don''t want to live anymore.  '
-      imageWidth: 40
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 34
+      imageHeight: 24
+      seconds: 2.5
     - character: 0
       text: 'At least you''re always honest with me. It''s better than repressing
         everything you feel from those who want to listen. '
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 60
+      imageHeight: 48
+      seconds: 7
     - character: 1
       text: 'I can''t deal with my emotions anymore. I feel so much... pain.  '
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 44
+      imageHeight: 24
+      seconds: 5
     - character: 0
       text: "You don\u2019t want to live, yet I\u2019d do anything to live again
         and spend time with you.  "
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 60
+      imageHeight: 36
+      seconds: 6
     - character: 0
       text: "I\u2019ll tell you what\u2026 I didn\u2019t paint this painting for
         no reason. This one in particular has a special meaning. I made it for you.  "
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 60
+      imageHeight: 48
+      seconds: 9
     - character: 0
       text: 'This painting is meant to show you what great fortitude you actually
         have.  '
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 60
+      imageHeight: 36
+      seconds: 4.5
     - character: 1
       text: 'What does that mean? '
-      imageWidth: 30
-      imageHeight: 10
+      imageWidth: 32
+      imageHeight: 18
       seconds: 2
     - character: 0
       text: 'After I explain this to you, I will disappear, and you will go on a
         journey with a friend. It will be an adventure and a challenge.  '
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 4
+      imageWidth: 60
+      imageHeight: 48
+      seconds: 9
     - character: 0
       text: "Be careful and confident, and\u2026 stay clear from the rain.  "
-      imageWidth: 50
-      imageHeight: 50
+      imageWidth: 56
+      imageHeight: 30
       seconds: 4
     - character: 0
       text: "Goodbye, I\u2019ll see you still in the next part of your dream\u2026. "
-      imageWidth: 50
-      imageHeight: 50
-      seconds: 3
+      imageWidth: 58
+      imageHeight: 30
+      seconds: 4.5
     - character: 1
       text: 'Huh...? '
-      imageWidth: 20
-      imageHeight: 10
+      imageWidth: 28
+      imageHeight: 14
       seconds: 1
   - dialogues:
     - character: 0
       text: 'You made it. '
-      imageWidth: 30
-      imageHeight: 10
-      seconds: 1
+      imageWidth: 44
+      imageHeight: 18
+      seconds: 1.5
     - character: 1
       text: What was even the point of that?
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 36
+      imageHeight: 24
+      seconds: 3
     - character: 0
       text: 'Well, you always told me that rain makes you feel sad. '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 56
+      imageHeight: 30
+      seconds: 4
     - character: 0
       text: 'So maybe if you could deal with that, you could deal with difficulties
         in real life.  '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 60
+      imageHeight: 36
+      seconds: 5.5
     - character: 0
       text: 'Tell me more about your life. Say anything. You know you used to be
         able to me anything. '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 60
+      imageHeight: 36
+      seconds: 6.5
     - character: 1
       text: Well, my love life sucks. I keep feeling like people don't like me enough.
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 48
+      imageHeight: 30
+      seconds: 5
     - character: 1
       text: 'And in terms of my craft, I feel like I always have to prove I''m as
         good as the men, so that they wouldn''t act like I''m less than. '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 60
+      imageHeight: 36
+      seconds: 9.5
     - character: 0
       text: 'You don''t have to want to prove that you''re strong like a man. A girl
         can be strong in her own way. The strength comes from your femininity too.  '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 60
+      imageHeight: 54
+      seconds: 10
     - character: 0
       text: 'Listen, in dreams, you can''t think clearly. You won''t be able to talk
         to me for long. I disappear soon every time, and you go on to the next part.  '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 60
+      imageHeight: 54
+      seconds: 10
     - character: 1
       text: 'That''s the worst part of this dream... '
-      imageWidth: 40
-      imageHeight: 40
-      seconds: 2
+      imageWidth: 38
+      imageHeight: 24
+      seconds: 3
   - dialogues:
     - character: 0
       text: 'Hey, kid. '
-      imageWidth: 30
-      imageHeight: 10
-      seconds: 1
+      imageWidth: 44
+      imageHeight: 18
+      seconds: 1.5
     - character: 0
       text: You made it again of course.
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 48
+      imageHeight: 24
+      seconds: 2.5
     - character: 0
       text: Next will be your last challenge.
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 50
+      imageHeight: 30
+      seconds: 2.5
     - character: 1
       text: And then what?
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 1
+      imageWidth: 30
+      imageHeight: 18
+      seconds: 1.5
     - character: 0
       text: And then you'll wake up.
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 1
+      imageWidth: 48
+      imageHeight: 24
+      seconds: 2.5
     - character: 1
       text: 'If I wake up, I''ll never see you again... '
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 38
+      imageHeight: 24
+      seconds: 3.5
     - character: 0
       text: Dreams don't last forever, kid...
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 50
+      imageHeight: 30
+      seconds: 2.5
     - character: 0
       text: But if you can get through all this, you know you can handle real life.
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 60
+      imageHeight: 36
+      seconds: 5.5
     - character: 0
       text: Have hope and faith, as without them a person breaks.
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 56
+      imageHeight: 30
+      seconds: 4
     - character: 1
       text: I still remember you saying that when you were alive...
-      imageWidth: 40
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 42
+      imageHeight: 24
+      seconds: 4
   - dialogues:
     - character: 0
       text: And now we part...
-      imageWidth: 20
-      imageHeight: 20
-      seconds: 1
+      imageWidth: 46
+      imageHeight: 24
+      seconds: 2
     - character: 1
       text: And now we part...
-      imageWidth: 20
-      imageHeight: 20
-      seconds: 1
+      imageWidth: 32
+      imageHeight: 18
+      seconds: 2
     - character: 0
       text: 'You can be there without me. '
-      imageWidth: 20
-      imageHeight: 20
-      seconds: 2
+      imageWidth: 48
+      imageHeight: 24
+      seconds: 2.5
 --- !u!114 &1737047530
 MonoBehaviour:
   m_ObjectHideFlags: 0
